@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+
+    <!--Allows for adaptive viewing-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Makes the title "Thunderplex"-->
+    <title>Thunderplex</title>
+
+    <!--Links JQuery and JQueryUI using a SRI hash-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js"
+            integrity="sha512-MSOo1aY+3pXCOCdGAYoBZ6YGI0aragoQsg1mKKBHXCYPIWxamwOE7Drh+N5CPgGI5SA9IEKJiPjdfqWFWmZtRA=="
+            crossorigin="anonymous"></script>
+
+    <!--Links the font "Google Sans"-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans"
+          integrity="sha512-CyU1ecEt7SLbn0dyg1RT0KvMc8ccwx43kbtDRNNZZSlpCxbAEVt9BMo89zySg4UqyPKwFNIWQQ7J3jlWCA8iJQ=="
+          crossorigin="anonymous">
+
+    <!--Links the custom JQueryUI template-->
+    <link rel="stylesheet" href="css/jquery-ui.css">
+
+    <!--Links the css file-->
+    <link rel="stylesheet" href="css/StyleSheet.css">
+</head>
+<body>
+
+    <!--Header with the name "THUNDERPLEX"-->
+    <h1 id="Title">THUNDERPLEX</h1><br />
+
+    <!--Div that contains the search input-->
+    <div id="search">
+
+        <!--Text box with an ID of query and place holder text that includes a magnifying glass-->
+        <input id="query" type="text" placeholder="&#x1F50D Search Thunderplex" /><br>
+
+        <!--Button with the value of Search-->
+        <input id="searchButton" type="button" value="Search" />
+
+        <!--Im Feeling Lucky button that takes you to the first page returned by API-->
+        <input id="feelingLuckyButton" type="button" value="I'm Feeling Lucky" />
+
+        <!--Button that displays current time-->
+        <input id="currentTimeButton" type="button" value="Current Time" />
+    </div>
+
+    <!--Empty div with ID of searchResults that contains the search results-->
+    <div id="searchResults">
+
+    </div>
+
+    <!--Empty div with ID of time that contains the current time in a JqueryUI dialog box-->
+    <div id="time">
+
+    </div>
+
+    <!--Links the javascript-->
+    <script src="js/site.js"></script>
+</body>
+</html>
